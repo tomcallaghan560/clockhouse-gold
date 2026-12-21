@@ -149,6 +149,9 @@ export default function HomePage() {
             <a href="#north-cork" className="hover:text-amber-600 transition-colors">
               North Cork Coverage
             </a>
+            <a href="/programming" className="hover:text-amber-600 transition-colors">
+  Programming
+</a>
             <a href="#our-difference" className="hover:text-amber-600 transition-colors">
               Why Ad-Free
             </a>
